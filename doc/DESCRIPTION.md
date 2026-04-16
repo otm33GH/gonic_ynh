@@ -1,1 +1,1 @@
-This is a dummy description of this app features
+Music streaming server / free-software subsonic server API implementation
